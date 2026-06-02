@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+saved_model/
+logs/
+.env
+*.egg-info/
+dist/
+build/
+.vscode/
+.idea/
